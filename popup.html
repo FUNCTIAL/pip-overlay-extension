@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PiP Overlay</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 240px;
+      background: #0f0f12;
+      color: #e8e8f0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 16px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .logo {
+      width: 32px;
+      height: 40px;
+      background: linear-gradient(135deg, #0060ff, #00aaff);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo svg {
+      width: 18px;
+      height: 18px;
+      stroke: #fff;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    h1 {
+      font-size: 13px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: 0.01em;
+    }
+
+    p.sub {
+      font-size: 11px;
+      color: #888;
+      margin-top: 1px;
+    }
+
+    .divider {
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+      margin: 12px 0;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      background: #0078ff;
+      border-radius: 50%;
+      flex-shrink: 0;
+      margin-top: 5px;
+    }
+
+    .info-row span {
+      font-size: 11px;
+      color: #aaa;
+      line-height: 1.5;
+    }
+
+    .footer {
+      margin-top: 14px;
+      font-size: 10px;
+      color: #555;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="logo">
+      <svg viewBox="0 0 24 24">
+        <rect x="2" y="4" width="20" height="14" rx="2"/>
+        <rect x="12" y="10" width="8" height="6" rx="1" fill="white" stroke="none"/>
+      </svg>
+    </div>
+    <div>
+      <h1>PiP Overlay</h1>
+      <p class="sub">Firefox-style Picture-in-Picture</p>
+      <p class="sub">by <a href="http://functial.in.th/" target="_blank" rel="noopener noreferrer"><b>FUNCTIAL</b></a></p>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="info-row">
+    <div class="dot"></div>
+    <span>Hover over any video to reveal the PiP button in the bottom-right corner.</span>
+  </div>
+  <!--<div class="info-row">
+    <div class="dot"></div>
+    <span>The button hides automatically when the video scrolls out of view.</span>
+  </div>
+  <div class="info-row">
+    <div class="dot"></div>
+    <span>Works on YouTube, Twitch, Twitter/X, and most video sites.</span>-->
+  </div>
+
+  <div class="footer">Active on all tabs · No permissions required</div>
+</body>
+</html>
